@@ -143,8 +143,20 @@ SHAP summary, feature-importance and individual-customer explanation plots are a
 ## 9. Installation and Execution
 
 ### Step 1: Clone or download the project
+Open Command Prompt or Terminal and run:
 
-Open the project folder in your development environment.
+```bash
+git clone https://github.com/ASHMITHA27/predictive-customer-churn-xgboost.git
+```
+
+Move into the project folder:
+
+```bash
+cd predictive-customer-churn-xgboost
+```
+
+Open the project folder in your development environment, such as VS Code or JupyterLab.
+
 
 ### Step 2: Install dependencies
 
