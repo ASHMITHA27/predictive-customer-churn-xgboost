@@ -1,0 +1,5 @@
+{
+    "model": "Weighted XGBoost",
+    "threshold": 0.57838374376297,
+    "scale_pos_weight": 2.768561872909699
+}

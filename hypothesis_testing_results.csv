@@ -1,0 +1,3 @@
+Hypothesis,Chi_Square,P_Value,Decision
+Internet Service vs Churn,328.26345137397004,2.2962170975696955e-73,Reject H0
+Partner Status vs Churn,158.7333820309922,2.1399113440759935e-36,Reject H0
