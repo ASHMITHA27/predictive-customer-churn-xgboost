@@ -128,6 +128,7 @@ The most influential features include:
 6. Two-year contract
 7. Electronic check payment method
 8. Monthly charges
+   
 SHAP summary, feature-importance and individual-customer explanation plots are available in the `reports/` folder.
 
 ## 8. Business Recommendations
